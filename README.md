@@ -6,13 +6,22 @@ The Elves need to load six more types of item onto the train before it can leave
 
 Nobody remembers which ID means what, but one Elf remembers that they used to have lots of contraptions, gizmos and apparatuses.
 
-**Goal:** find the three most common IDs in the list.
+### Part 1
+
+**Goal:** multiply together the three IDs that appear **most** often.
+
+### Part 2
+
+The Elves still need three more things: thingamabobs, thingamajigs and screws. There were only ever a few containers of each.
+
+**Goal:** multiply together the three IDs that appear **least** often.
 
 ## Approach
 
-1. Read the IDs from the input file.
-2. Count how many times each ID appears.
-3. Sort by count, highest first, and take the top three.
+1. Read the input file and count how many times each ID appears.
+2. Pair each ID with its count, so sorting doesn't lose which count belongs to which ID.
+3. **Part 1:** sort by count, highest first, and multiply the IDs of the first three.
+4. **Part 2:** drop IDs that never appear (count 0), sort by count, lowest first, and multiply the IDs of the first three.
 
 ## Running
 
